@@ -1,0 +1,56 @@
+{
+  "cleaning_log": {
+    "raw_rows": 70000,
+    "raw_columns": 12,
+    "missing_values_raw": 0,
+    "duplicates_removed": 24,
+    "invalid_ap_hi_count": 228,
+    "invalid_ap_lo_count": 1006,
+    "inverted_bp_count": 1236,
+    "invalid_height_count": 53,
+    "invalid_weight_count": 7,
+    "total_noisy_rows_removed": 1378,
+    "invalid_bmi_count": 25,
+    "valid_rows_after_cleaning": 68573,
+    "percent_retained": 97.96
+  },
+  "final_feature_columns": [
+    "height",
+    "weight",
+    "ap_hi",
+    "ap_lo",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active",
+    "age_years",
+    "bmi",
+    "pulse_pressure",
+    "mean_arterial_pressure",
+    "gender_male",
+    "is_hypertensive",
+    "metabolic_risk_score",
+    "lifestyle_risk_score"
+  ],
+  "final_feature_count": 17,
+  "class_distribution": {
+    "0": 34646,
+    "1": 33927
+  },
+  "pca_and_correlations": {
+    "pc1_var_pct": 26.6,
+    "pc2_var_pct": 14.47,
+    "components_for_90pct_variance": 9,
+    "top_correlations_with_cardio": {
+      "ap_hi": 0.4281,
+      "is_hypertensive": 0.4123,
+      "mean_arterial_pressure": 0.4092,
+      "ap_lo": 0.3397,
+      "pulse_pressure": 0.3366,
+      "age_years": 0.2395,
+      "metabolic_risk_score": 0.2232,
+      "cholesterol": 0.2214
+    }
+  }
+}

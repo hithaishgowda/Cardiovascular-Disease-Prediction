@@ -1,0 +1,11 @@
+k,weights,Val_Accuracy,Val_ROC_AUC
+5,uniform,0.6954,0.745
+5,distance,0.6864,0.7376
+11,uniform,0.7156,0.7709
+11,distance,0.7054,0.762
+21,uniform,0.7244,0.7822
+21,distance,0.7193,0.7743
+35,uniform,0.7284,0.7886
+35,distance,0.7243,0.7817
+51,uniform,0.7288,0.791
+51,distance,0.7242,0.7851
